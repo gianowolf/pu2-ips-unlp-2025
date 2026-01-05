@@ -1,0 +1,10 @@
+[audio]
+dtype = "float32"
+normalize = true
+peak = 0.98
+
+[paths]
+input_mat = "data/raw/guitarra.mat"
+output_dir = "data/out"
+wav_dir = "data/out/wav"
+fig_dir = "data/out/figs"
